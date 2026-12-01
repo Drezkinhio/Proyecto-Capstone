@@ -84,6 +84,7 @@ El problema lo vive el equipo de gestión del Hub Providencia (al no tener datos
 - [S13 - Desafío de ingeniería, pitch de solución y prototipo.](bitacora/S13.md)
 - [S14 - Desafío de Ingeniería (huevo), Pitch de Solución y Prototipado](bitacora/S14.md)
 - [S15 - Lineamientos Finales de Capstone y Segundo Avance](bitacora/S15.md)
+- [S16 - Validación Final del Prototipo y Preparación Feria Capstone.](bitacora/S16.md)
 
 ## Evidencias principales
 1. **Acta de Constitución y Gobernanza del Equipo (S02)**
