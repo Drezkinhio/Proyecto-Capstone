@@ -676,7 +676,7 @@
         document.getElementById("enrRutDisplay").innerText = rut;
         document.getElementById("enrHashPreview").innerText = hashId;
         document.getElementById("enrNombre").value = "";
-        document.getElementById("enrTelefono").value = "+56 9 ";
+        document.getElementById("enrTelefono").value = "56 9 ";
       }
     }
 
@@ -760,7 +760,7 @@ async function enviarAGoogleSheets(datos) {
   idAnonimo: datos.idAnonimo || "USR-OK",
   nombre: datos.nombre || "Visitante",
   // Limpia el '+' y espacios justo antes de enviar a la nube
-  telefono: (datos.telefono || "").toString().replace(/^\+/, "").replace(/\s+/g, ""), 
+  telefono: (datos.telefono || "").toString().replace(/[^0-9]/g, ""), 
   perfil: datos.perfil || "Estudiante",
   espacio: datos.espacio || "Cowork",
   tipoIngreso: datos.tipoIngreso || "QR"
